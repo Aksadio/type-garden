@@ -14,11 +14,3 @@ A type generator where stems and roses grow out of the letters as you type.
 It is one self-contained file: plain JavaScript and canvas, no build step, no dependencies.
 Letters use [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) Bold and the interface uses
 [DM Mono](https://fonts.google.com/specimen/DM+Mono), both loaded from Google Fonts.
-
-
-
-## Credit
-
-This is a remake of [Type Garden](https://type-garden.vercel.app) by Akshat Agarwal, rebuilt as a single
-HTML file with Playfair Display in place of the original commercial typeface. The original design and
-concept belong to its author. Check with them before using this commercially or adding a license.
