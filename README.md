@@ -15,16 +15,7 @@ It is one self-contained file: plain JavaScript and canvas, no build step, no de
 Letters use [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) Bold and the interface uses
 [DM Mono](https://fonts.google.com/specimen/DM+Mono), both loaded from Google Fonts.
 
-## Run it
 
-Open `index.html` in any modern browser. An internet connection is needed once for the fonts.
-
-## Put it online with GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then save.
-4. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Credit
 
